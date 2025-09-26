@@ -1,0 +1,40 @@
+# =============== #
+# Unity.gitignore #
+# =============== #
+
+# Ignore user-specific files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Unity generated files
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+UserSettings/
+
+# Cache
+.sysinfo
+*.stackdump
+*.swp
+
+# Asset meta data should only be ignored when the correspo

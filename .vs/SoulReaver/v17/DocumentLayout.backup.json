@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|c:\\users\\owner\\documents\\unity_practice\\soulreaver\\assets\\scripts\\texturegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\texturegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|c:\\users\\owner\\documents\\unity_practice\\soulreaver\\assets\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\assets\\scripts\\mapdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mapdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\assets\\scripts\\noisegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\noisegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\assets\\scripts\\planechunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planechunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\assets\\scripts\\planeheightmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planeheightmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECD45349-2B5A-5221-2A14-5D4D1AA05DC3}|Assembly-CSharp-Editor.csproj|C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\assets\\scripts\\editor\\mapgeneratoreditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECD45349-2B5A-5221-2A14-5D4D1AA05DC3}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\scripts\\editor\\mapgeneratoreditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\assets\\scripts\\planegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E4FED72-A879-A353-8647-33C1FC702A34}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\Mats\\shaders\\HeightMapShader.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Mats\\shaders\\HeightMapShader.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TextureGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\TextureGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\TextureGenerator.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\TextureGenerator.cs",
+              "RelativeToolTip": "Assets\\scripts\\TextureGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:43:33.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NoiseGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\NoiseGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\NoiseGenerator.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\NoiseGenerator.cs",
+              "RelativeToolTip": "Assets\\scripts\\NoiseGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:30:00.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MapGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\MapGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\MapGenerator.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\MapGenerator.cs",
+              "RelativeToolTip": "Assets\\scripts\\MapGenerator.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:02:38.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MapGeneratorEditor.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\Editor\\MapGeneratorEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\Editor\\MapGeneratorEditor.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\Editor\\MapGeneratorEditor.cs",
+              "RelativeToolTip": "Assets\\scripts\\Editor\\MapGeneratorEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:49:40.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MapDisplay.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\MapDisplay.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\MapDisplay.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\MapDisplay.cs",
+              "RelativeToolTip": "Assets\\scripts\\MapDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:48:47.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlaneHeightMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\PlaneHeightMapper.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\PlaneHeightMapper.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\PlaneHeightMapper.cs",
+              "RelativeToolTip": "Assets\\scripts\\PlaneHeightMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T20:26:06.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlaneChunk.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\PlaneChunk.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\PlaneChunk.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\PlaneChunk.cs",
+              "RelativeToolTip": "Assets\\scripts\\PlaneChunk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T20:21:21.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlaneGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\PlaneGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\PlaneGenerator.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\scripts\\PlaneGenerator.cs",
+              "RelativeToolTip": "Assets\\scripts\\PlaneGenerator.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAtwEcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T20:21:18.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HeightMapShader.shader",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\Mats\\shaders\\HeightMapShader.shader",
+              "RelativeDocumentMoniker": "Assets\\Mats\\shaders\\HeightMapShader.shader",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Unity_practice\\SoulReaver\\Assets\\Mats\\shaders\\HeightMapShader.shader",
+              "RelativeToolTip": "Assets\\Mats\\shaders\\HeightMapShader.shader",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-09-22T20:06:31.949Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
